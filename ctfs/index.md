@@ -19,7 +19,7 @@ Outros eventos da região estão no [calendário de eventos]({{ '/eventos/' | re
 
 ## Já rolaram
 
-### SERIGY CONF
+### Root no Mangue CTF
 
 27/11/2026, na UFS, das 8:30h às 15h. CTF individual, e só quem jogou presencialmente concorria à premiação.
 
